@@ -1,0 +1,9 @@
+function startChat() {
+  const chatBox = document.getElementById("chatBox");
+
+  const msg = document.createElement("div");
+  msg.innerText = "🤖 Stand Ai: Hello! I am your AI assistant (demo mode)";
+  msg.style.marginTop = "20px";
+
+  chatBox.appendChild(msg);
+}
